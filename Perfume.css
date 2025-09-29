@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:  hsl(30, 38%, 92%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+img{
+    width: 50%;
+    border-radius: 5px 0px 0px 5px;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+.rat{
+    font-weight: lighter;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.ball{
+    color: hsl(158, 36%, 37%);
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.gold{
+    font-weight:lighter;
+    margin-top: 8px;
+    margin-bottom: 9px;
+    height: 170px;;
+}
+.gab{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+button{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(158, 36%, 37%);
+    flex-direction: row;
+    width: 250px;
+    height: 20px;
+    color:hsl(0, 0%, 100%);
+    border-radius: 5px;
+    padding: 15px;
+}
+.fume{
+    width: 20px;
+    align-items: center;
+    margin-right: 20px;
+}
+del{
+    align-items: center;
+    color: black;
+    font-size: x-small;
+}
+.perfume{
+    background-color:hsl(0, 0%, 100%);
+    width: 300px;
+    height: 310px;
+    border-radius: 0px 5px 5px 0px;
+    padding-left: 30px;
+}
+small{
+    font-weight: lighter;
+}
